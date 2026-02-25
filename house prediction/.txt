@@ -1,0 +1,3 @@
+Data Preparation
+
+The project involves cleaning and scaling the Kaggle dataset to ensure the model learns from realistic, representative sales records.
